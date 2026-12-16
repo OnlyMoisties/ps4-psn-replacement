@@ -1,0 +1,8 @@
+console/build/
+console/dist/
+*.bak*
+*.log
+__pycache__/
+*.bin
+*.prx
+*.elf
