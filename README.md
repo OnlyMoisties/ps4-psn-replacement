@@ -17,15 +17,6 @@ my psn replacement for the ps4. sonys own ui (friends, profile, parties, message
 - hot reload - drop a new copy of a module in and it takes over the hooks live, no reboot
 - auto scan - all the party daemon stuff gets found from sonys own log strings so it isnt tied to one firmware
 
-## whats being worked on
-
-- push events so the host sees people join live (member joined/left, invites). server + relay side done, delivering into the 10.xx/14.02 daemon now
-- party voice (webrtc, needs the bridge / customMessage signalling relayed)
-- elapsed time on the joiners side shows aN:aN
-- 10.xx avatars
-- keeper reloading the layer after a shell restart
-- messages, music -> radio, notifications after that
-
 ## firmwares
 
 | fw | party type | status |
@@ -64,8 +55,6 @@ docs/
 2. `start_keeper.bin` to :9090 - keeper goes into shellcore and loads psnprobe + psnweb into the dashboard
 3. `start_partyprobeN.bin` - loads psndaemon into the party daemon
 4. the home screen probe does all the https (party daemon cant), it passes requests through files in `/data/GoldHEN/psnr/fwd/`
-
-later on the helper payload will do all of this in one payload.
 
 ## building
 

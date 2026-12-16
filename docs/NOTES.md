@@ -133,11 +133,3 @@ going with 10.xx -> latest
 - hot reload registry: UD/GoldHEN/psnr/hookreg_<kind>_<pid>.txt = "<eboot base> <reg addr>". newer copy re-points the hooks and calls sonys original, old threads stop on a generation counter
 - dont hammer the goldhen :9090 loader with polling, it dies
 
-## stuff left
-
-- push into the v2 daemon (in progress)
-- voice - webrtc_daemon.self + RtcChannelManager, stun from UriBuilder::GetStunServerUri
-- 10.xx avatars
-- keeper reload after a shell crash
-- block *.update.playstation.net in the probe too
-- messages, music panel -> radio

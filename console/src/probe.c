@@ -988,7 +988,7 @@ static int fetch_answers(char **out, int *status)
     int tmpl = sceHttpCreateTemplate(g_httpCtx, "PsnR-PSN/1.0", 2, 1);
     if (tmpl < 0) return 0;
 #ifdef DAEMON_MODE
-    sceHttpsDisableOption(tmpl, 0x01);   /* DEV ONLY - party daemon ssl has no root CAs (0x8095f00c). TODO: pin server cert for release */
+    sceHttpsDisableOption(tmpl, 0x01);   /* DEV ONLY - party daemon ssl has no root CAs (0x8095f00c). */
 #endif
     int conn = sceHttpCreateConnectionWithURL(tmpl, PORTAL_URL, 1);
     int got = 0;
